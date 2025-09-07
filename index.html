@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="text">
+        <h1>Welcome</h1>
+        <p>A  simple webpage to see random phothos and rate them</p>
+    </div>
+  <div class="image-container">
+    <img src="https://picsum.photos/600?random=1">
+
+
+  </div>
+    <!-- Developing a feedback collection sysytem -->
+     <div class="container">
+        <!-- Public Feedback Form -->
+        <div id="feedback-form" class="card">
+            <h1>📝 Share Your Feedback</h1>
+            <p>Rate the picture above</p>
+           
+            <form id="feedbackForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Rating</label>
+                    <div class="rating">
+                        <span class="star" data-rating="1">★</span>
+                        <span class="star" data-rating="2">★</span>
+                        <span class="star" data-rating="3">★</span>
+                        <span class="star" data-rating="4">★</span>
+                        <span class="star" data-rating="5">★</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Share your thoughts..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn">Submit Feedback</button>
+            </form>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="nav-btn" onclick="showAdminLogin()">Admin Login</button>
+            </div>
+        </div>
+
+        <!-- Admin Login -->
+        <div id="admin-login" class="card hidden">
+            <h2>🔐 Admin Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" class="btn">Login</button>
+            </form>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="nav-btn" onclick="showFeedbackForm()">Back to Feedback</button>
+            </div>
+        </div>
+
+        <!-- Admin Dashboard -->
+        <div id="admin-dashboard" class="card hidden">
+            <h2>📊 Admin Dashboard</h2>
+            
+            <div class="admin-nav">
+                <button class="nav-btn active" onclick="showFeedback()">View Feedback</button>
+                <button class="nav-btn" onclick="logout()">Logout</button>
+            </div>
+            
+            <div id="feedback-list"></div>
+        </div>
+
+        <!-- Message Display -->
+        <div id="message-display"></div>
+    </div>
+    <div class="footer">
+  
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Soumajit Bhattacharjee. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="https://www.linkedin.com/in/soumajit-bhattacharjee-b620a1265/">LinkedIn</a></li>
+      <li><a href="https://github.com/StarboySoumajit23">GitHub</a></li>
+      <li><a href="https://leetcode.com/u/T9OuhaMXJI/">LeetCode</a></li>
+    </ul>
+  </div>
+</div>
+  <script src="./script.js"></script>
+</body>
+</html>

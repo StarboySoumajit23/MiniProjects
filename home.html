@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="./home.css">
+</head>
+<body>
+    <!-- save as index.html (or paste into your page) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Navbar Example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- decorative header background -->
+  
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <!-- logo (light / dark) -->
+    <div class="nav__left">
+      <img src="./mylogo.png" alt="Logo" class="nav__logo nav__logo--light">
+    
+    </div>
+
+    <!-- desktop menu -->
+    <ul class="nav__menu">
+      <li><a href="#top">Home</a></li>
+     
+      <li><a href="#work">My Work</a></li>
+      <li><a href="#contact">Contact me</a></li>
+    </ul>
+
+    <!-- right controls -->
+    <div class="nav__actions">
+     
+
+      <a class="contact-btn" href="#contact">Contact
+        <img src="./arrow-icon.png" alt="" class="arrow-icon arrow-icon--light">
+       
+      </a>
+
+      <!-- mobile hamburger -->
+      <button id="hamburger" class="hamburger" aria-label="Open menu">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- mobile side menu (off-canvas) -->
+  <aside id="sideMenu" class="side-menu" aria-hidden="true">
+    <button class="side-menu__close" aria-label="Close menu">
+      <img src="./close-black.png" alt="close" class="close-icon close-icon--light">
+      
+    </button>
+
+    <ul class="side-menu__list">
+      <li><a href="#top">Home</a></li>
+      
+      <li><a href="#work">My Work</a></li>
+      <li><a href="#contact">Contact me</a></li>
+    </ul>
+  </aside>
+
+  <!-- small content for demo -->
+  <main style="padding-top:110px;">
+    <section id="top" style="height:650px ">
+     <h1>Welcome</h1>
+    <p>This is a place I want to showcase my mini-projects during my Internship</p>
+
+    </section>
+  </main>
+
+
+    
+    <div>
+        <section id="work" class="work-section">
+  <div class="work-header">
+    
+    <h2 class="title">My  work During Internship</h2>
+    <p class="lead">
+      Explore my latest project that I have done during internship
+    </p>
+  </div>
+
+  <div class="projects-grid" >
+    <article class="project-card estate" style="background-image: url(./f.png);">
+      <div class="project-info">
+        <div >
+          <h3>Random phothos</h3>
+          <p class="muted">A  website to see random phothos</p>
+        </div>
+        <a class="project-link" href="index.html" target="_blank" rel="noopener noreferrer" aria-label="Open Estate">
+          <img src="./send-icon.png" alt="">
+        </a>
+      </div>
+    </article>
+
+   
+
+    <article class="project-card todo" style="background: url(./w.png);">
+      <div class="project-info" >
+        <div>
+          <h3>Weather API</h3>
+          <p class="muted">Check Weather around you</p>
+        </div>
+        <a class="project-link" href="./weather.html" target="_blank" rel="noopener noreferrer" aria-label="Open Weather App">
+          <img src="./send-icon.png" alt="">
+        </a>
+      </div>
+    </article>
+
+    
+    
+
+    
+  </div>
+</section>
+
+
+    </div>
+    <div class="footer-bottom" id="contact">
+    <p>© 2025 Soumajit Bhattacharjee. All rights reserved.</p>
+    <ul class="social-links">
+      <li><a href="https://www.linkedin.com/in/soumajit-bhattacharjee-b620a1265/">LinkedIn</a></li>
+      <li><a href="https://github.com/StarboySoumajit23">GitHub</a></li>
+      <li><a href="https://leetcode.com/u/T9OuhaMXJI/">LeetCode</a></li>
+    </ul>
+  </div>
+    
+</body>
+</html>

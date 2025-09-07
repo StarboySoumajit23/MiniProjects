@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="./weather.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Get Weather in your area</h1>
+
+    <form id="searchForm" class="search">
+      <input id="locationInput" type="text" placeholder="Enter city or location (e.g. London or 94016)" required />
+      <button type="submit" id="searchBtn">Get Weather</button>
+    </form>
+
+    <div id="status" class="status"></div>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="card">
+        <div class="left">
+          <img id="condIcon" src="" alt="" class="cond-icon">
+        </div>
+        <div class="right">
+          <h2 id="place"></h2>
+          <p class="cond-text" id="condText"></p>
+          <p class="temp" id="tempC"></p>
+          <p class="temp-f" id="tempF"></p>
+          <p id="isDay" class="is-day"></p>
+          <p class="meta" id="localtime"></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>Powered by Soumajit.com</small>
+    </footer>
+  </main>
+ <script src="./weather.js"></script>
+</body>
+</html>
